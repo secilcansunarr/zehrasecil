@@ -1,0 +1,39 @@
+body {
+    background-color: #1e62d0;
+    font-family: 'Verdana', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.serit {
+    background-color: #d9c37f;
+    color: #2c481e;
+    text-align: center;
+    padding: 15px 0;
+    margin: 0;
+}
+
+h2 {
+    color: #111111;
+    text-align: center;
+    margin-top: 25px;
+}
+
+img {
+    width: 30%;
+    height: auto;
+    border: solid 8px black;
+    background-color: white;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10%;
+}
+
+p {
+    color: #ffffff;
+    text-align: center;
+    line-height: 1.6;
+    width: 60%;
+    margin: 20px auto;
+}
