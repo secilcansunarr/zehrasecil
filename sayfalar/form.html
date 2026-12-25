@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form | Tomurcuk Atölyesi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 class="serit">Tomurcuk Atölyesi - Sipariş Formu</h1>
+
+    <div class="menu">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <a href="sss.html">SSS</a>
+        <a href="iletisim.html">İletişim</a>
+        <a href="form.html">Form</a>
+    </div>
+
+    <div class="icerik">
+        <h2>Buket &amp; Bilgi Formu</h2>
+        <form action="index.html" method="get">
+            <label for="ad">Ad Soyad:</label><br>
+            <input type="text" id="ad" name="ad" required><br><br>
+
+            <label for="eposta">E-posta:</label><br>
+            <input type="email" id="eposta" name="eposta" required><br><br>
+
+            <label for="secim">Görsel / Buket Seçimi:</label><br>
+            <select id="secim" name="secim">
+                <option value="cicek-bir">Çiçek Bir - Günlük Çiçek Seçkisi</option>
+                <option value="cicek-iki">Çiçek İki - Paketli Buket</option>
+                <option value="cicek-uc">Çiçek Üç - Saksı &amp; Vitrin</option>
+                <option value="cicek-dort">Çiçek Dört - Özel Aranjman</option>
+            </select><br><br>
+
+            <label for="not">Not:</label><br>
+            <textarea id="not" name="not" rows="4"></textarea><br><br>
+
+            <input type="submit" value="Gönder">
+        </form>
+    </div>
+
+    <div class="altbilgi">
+        &copy; 2026 Tomurcuk Atölyesi
+    </div>
+
+</body>
+</html>
+</html>
