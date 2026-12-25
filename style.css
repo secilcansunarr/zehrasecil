@@ -1,39 +1,132 @@
 body {
-    background-color: #1e62d0;
+    background-color: #cde8f6;
     font-family: 'Verdana', sans-serif;
     margin: 0;
     padding: 0;
+    color: #1f3542;
+    line-height: 1.6;
 }
 
 .serit {
-    background-color: #d9c37f;
-    color: #2c481e;
+    background-color: #2b5b73;
+    color: #ffffff;
     text-align: center;
-    padding: 15px 0;
+    padding: 20px 10px;
     margin: 0;
+    border-bottom: 4px solid #ffffff;
+}
+
+.menu {
+    background-color: #e9f5fc;
+    text-align: center;
+    padding: 12px 0;
+    border-bottom: 3px solid #2b5b73;
+}
+
+.menu a {
+    color: #1f3542;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 10px;
+    padding: 6px 12px;
+    border: 1px solid #8bb8cf;
+    border-radius: 6px;
+}
+
+.menu a:hover {
+    background-color: #2b5b73;
+    color: #ffffff;
+}
+
+.icerik {
+    width: 82%;
+    margin: 25px auto;
+    background-color: #ffffff;
+    padding: 25px;
+    border: 3px solid #2b5b73;
+    border-radius: 12px;
 }
 
 h2 {
-    color: #111111;
+    color: #2b5b73;
     text-align: center;
-    margin-top: 25px;
+    margin-top: 5px;
 }
 
-img {
-    width: 30%;
-    height: auto;
-    border: solid 8px black;
-    background-color: white;
-    display: block;
-    margin-left: auto;
-    margin-right: auto;
-    border-radius: 10%;
+h3 {
+    color: #3e6f88;
 }
 
-p {
+.galeri {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.galeri img {
+    width: 21%;
+    height: 220px;
+    object-fit: cover;
+    margin: 8px;
+    border: 5px solid #2b5b73;
+    outline: 3px solid #cde8f6;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    border: 2px solid #2b5b73;
+}
+
+th, td {
+    border: 1px solid #8bb8cf;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #2b5b73;
     color: #ffffff;
+}
+
+form label {
+    font-weight: bold;
+    color: #2b5b73;
+}
+
+form input[type="text"],
+form input[type="email"],
+form select,
+form textarea {
+    width: 96%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 2px solid #8bb8cf;
+    border-radius: 6px;
+    background-color: #f6fbfe;
+}
+
+form input[type="submit"] {
+    background-color: #2b5b73;
+    color: #ffffff;
+    border: 2px solid #1f3542;
+    padding: 10px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+form input[type="submit"]:hover {
+    background-color: #1f3542;
+}
+
+.altbilgi {
     text-align: center;
-    line-height: 1.6;
-    width: 60%;
-    margin: 20px auto;
+    padding: 15px;
+    background-color: #e9f5fc;
+    color: #1f3542;
+    border-top: 3px solid #2b5b73;
+    margin-top: 30px;
+    font-size: 14px;
 }
